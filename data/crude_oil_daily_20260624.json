@@ -1,0 +1,62 @@
+{
+  "report_date": "2026-06-24",
+  "timezone": "Asia/Shanghai",
+  "window_hours": 32,
+  "topic": "原油新闻日报",
+  "summary": "过去32小时的有效增量集中在油价跌至冲突以来低位、霍尔木兹通行恢复、美国给予伊朗石油临时制裁豁免、机构下修远期需求与油价预期。",
+  "key_prices": [
+    {
+      "symbol": "Brent",
+      "price_usd_per_barrel": 76.71,
+      "change": "-0.5%",
+      "note": "接近四个月低位"
+    },
+    {
+      "symbol": "WTI",
+      "price_usd_per_barrel": 72.85,
+      "change": "-0.5%",
+      "note": "延续前日跌势"
+    }
+  ],
+  "deduped_items": [
+    {
+      "time": "6月24日早间",
+      "title": "油价继续承压，Brent约76.71美元/桶，WTI约72.85美元/桶",
+      "readout": "供应中断风险溢价继续回落。"
+    },
+    {
+      "time": "6月24日亚洲盘",
+      "title": "国际海事组织获安全保证，数百艘船有望离开波斯湾",
+      "readout": "航运安全预期边际改善。"
+    },
+    {
+      "time": "6月23日美盘",
+      "title": "WTI收于73.21美元/桶，Brent收于77.08美元/桶",
+      "readout": "价格确认完成风险溢价回吐。"
+    },
+    {
+      "time": "6月23日",
+      "title": "美国给予伊朗石油60天制裁豁免",
+      "readout": "供应端利空明确，但协议细节保留尾部风险。"
+    },
+    {
+      "time": "6月23日",
+      "title": "高运费吸引油轮重返霍尔木兹",
+      "readout": "运费补偿推动物理供应链恢复。"
+    },
+    {
+      "time": "6月23日",
+      "title": "高盛提示远期需求下修风险",
+      "readout": "中长期逻辑从供给冲击转向需求替代。"
+    }
+  ],
+  "sources": [
+    "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-june-24-crude-oil-near-4-month-low-as-more-tankers-pass-through-hormuz-what-are-experts-saying/articleshow/131952818.cms?from=mdr",
+    "https://www.wsj.com/finance/commodities-futures/oil-falls-on-signs-of-more-easing-of-supply-disruptions-in-mideast-8b2de17c",
+    "https://www.marketwatch.com/story/oil-tankers-are-being-lured-back-into-the-strait-of-hormuz-by-big-payouts-31bf81c8",
+    "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-sell-off-oil-prices-us-waiving-oil-sanctions-iran/card/global-oil-prices-settle-at-lowest-level-since-the-start-of-iran-war-vGsJVkF13y8lvrGWZ7H0",
+    "https://www.wsj.com/finance/commodities-futures/oil-futures-rise-on-likely-technical-recovery-4d78de6f",
+    "https://www.barrons.com/articles/oil-prices-today-iran-sanctions-hormuz-a49cd51b",
+    "https://www.businessinsider.com/goldman-sachs-oil-prices-iran-war-electric-vehicles-gas-prices-2026-6"
+  ]
+}

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>原油新闻日报｜2026-06-24</title>
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --paper: #ffffff;
+      --ink: #162019;
+      --muted: #657066;
+      --line: #dfe4dd;
+      --accent: #0c6b4d;
+      --accent-2: #b54b2d;
+      --soft: #edf3ef;
+      --soft-2: #fbefe9;
+      --shadow: 0 18px 50px rgba(29, 42, 34, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.55;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .page {
+      width: min(1180px, calc(100vw - 48px));
+      margin: 0 auto;
+      padding: 34px 0 42px;
+    }
+
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      min-height: 300px;
+      border-bottom: 1px solid var(--line);
+      background:
+        linear-gradient(115deg, rgba(12, 107, 77, 0.08), transparent 44%),
+        linear-gradient(180deg, #ffffff, #f9fbf8);
+    }
+
+    .hero-main {
+      padding: 42px 46px 36px;
+    }
+
+    .date-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    h1 {
+      margin: 18px 0 18px;
+      font-size: clamp(34px, 5vw, 62px);
+      line-height: 0.98;
+      letter-spacing: 0;
+      max-width: 780px;
+    }
+
+    .lead {
+      margin: 0;
+      max-width: 700px;
+      color: #3c473f;
+      font-size: 18px;
+    }
+
+    .hero-side {
+      padding: 34px 34px 34px 0;
+      display: grid;
+      align-content: center;
+    }
+
+    .price-panel {
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.78);
+      padding: 28px;
+    }
+
+    .panel-title {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .prices {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .price {
+      background: var(--soft);
+      border: 1px solid #d8e4dc;
+      padding: 18px;
+      min-height: 112px;
+    }
+
+    .price strong {
+      display: block;
+      font-size: 36px;
+      line-height: 1;
+      margin: 8px 0;
+    }
+
+    .price span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .delta {
+      color: var(--accent-2);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .content {
+      padding: 34px 46px 44px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .summary {
+      border: 1px solid var(--line);
+      padding: 18px;
+      background: #fff;
+      min-height: 132px;
+    }
+
+    .summary b {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .summary p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      border-top: 2px solid var(--ink);
+      padding-top: 16px;
+      margin: 4px 0 18px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.2;
+    }
+
+    .section-title span {
+      color: var(--muted);
+      font-size: 13px;
+      text-align: right;
+    }
+
+    .timeline {
+      border: 1px solid var(--line);
+    }
+
+    .item {
+      display: grid;
+      grid-template-columns: 152px 1fr 250px;
+      gap: 24px;
+      padding: 20px 22px;
+      border-bottom: 1px solid var(--line);
+      background: #fff;
+    }
+
+    .item:nth-child(even) { background: #fbfcfb; }
+    .item:last-child { border-bottom: 0; }
+
+    .time {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .event h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+
+    .event p {
+      margin: 0;
+      color: #465049;
+      font-size: 14px;
+    }
+
+    .readout {
+      align-self: start;
+      background: var(--soft-2);
+      border-left: 3px solid var(--accent-2);
+      padding: 12px 14px;
+      color: #653222;
+      font-size: 13px;
+      font-weight: 650;
+    }
+
+    .dedupe {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .note {
+      background: var(--soft);
+      border: 1px solid #d8e4dc;
+      padding: 18px 20px;
+    }
+
+    .note h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+
+    .note ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #435047;
+      font-size: 14px;
+    }
+
+    .sources {
+      margin-top: 28px;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .sources a {
+      color: #2a6a52;
+      border-bottom: 1px solid rgba(42, 106, 82, 0.35);
+    }
+
+    @media (max-width: 900px) {
+      .page { width: min(100vw - 24px, 720px); padding: 16px 0 28px; }
+      .hero { grid-template-columns: 1fr; }
+      .hero-main { padding: 28px 24px 20px; }
+      .hero-side { padding: 0 24px 24px; }
+      .content { padding: 24px; }
+      .summary-grid { grid-template-columns: 1fr 1fr; }
+      .item { grid-template-columns: 1fr; gap: 10px; }
+      .dedupe { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .prices, .summary-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 36px; }
+      .lead { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="sheet">
+      <section class="hero">
+        <div class="hero-main">
+          <div class="date-row">
+            <span>原油新闻日报</span>
+            <span class="dot"></span>
+            <span>2026-06-24</span>
+            <span class="dot"></span>
+            <span>过去32小时更新清洗</span>
+          </div>
+          <h1>霍尔木兹复航预期压低原油风险溢价</h1>
+          <p class="lead">过去32小时的有效增量集中在四条主线：油价跌至冲突以来低位、霍尔木兹通行恢复、美国给予伊朗石油临时制裁豁免、机构开始下修远期需求与油价预期。</p>
+        </div>
+        <aside class="hero-side">
+          <div class="price-panel">
+            <p class="panel-title">关键价格观察｜6月24日早间报道口径</p>
+            <div class="prices">
+              <div class="price">
+                <span>Brent</span>
+                <strong>$76.71</strong>
+                <div class="delta">-0.5%｜接近四个月低位</div>
+              </div>
+              <div class="price">
+                <span>WTI</span>
+                <strong>$72.85</strong>
+                <div class="delta">-0.5%｜延续前日跌势</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="content">
+        <div class="summary-grid">
+          <div class="summary">
+            <b>价格</b>
+            <p>布伦特和WTI均回落至3月初以来低位附近，短线定价由地缘风险转向供应恢复。</p>
+          </div>
+          <div class="summary">
+            <b>供应</b>
+            <p>更多油轮穿越霍尔木兹海峡，安全保证和高运费共同推动船东恢复通行。</p>
+          </div>
+          <div class="summary">
+            <b>政策</b>
+            <p>美国对伊朗石油给予60天制裁豁免，强化市场对伊朗出口回归的预期。</p>
+          </div>
+          <div class="summary">
+            <b>风险</b>
+            <p>通行费、核查争议、海峡去雷和基础设施恢复仍会保留部分风险溢价。</p>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <h2>去重后新闻列表</h2>
+          <span>同一事件的转载、盘中价格更新、Dow Jones系重复报道已合并</span>
+        </div>
+
+        <div class="timeline">
+          <div class="item">
+            <div class="time">6月24日早间</div>
+            <div class="event">
+              <h3>油价继续承压，Brent约76.71美元/桶，WTI约72.85美元/桶</h3>
+              <p>报道指出，更多滞留海湾的油轮准备通过霍尔木兹海峡，缓解供应中断担忧。两个基准均延续周二跌势，并触及3月初以来弱位。</p>
+            </div>
+            <div class="readout">日报表述：供应中断风险溢价继续回落。</div>
+          </div>
+
+          <div class="item">
+            <div class="time">6月24日亚洲盘</div>
+            <div class="event">
+              <h3>国际海事组织获安全保证，数百艘船有望离开波斯湾</h3>
+              <p>WSJ援引ANZ称，油轮通行变得更公开，相关安排由伊朗、阿曼和美国配合推进。霍尔木兹海峡通常承载全球约五分之一石油运输。</p>
+            </div>
+            <div class="readout">日报表述：航运安全预期边际改善。</div>
+          </div>
+
+          <div class="item">
+            <div class="time">6月23日美盘</div>
+            <div class="event">
+              <h3>WTI收于73.21美元/桶，Brent收于77.08美元/桶</h3>
+              <p>美盘收盘价显示，原油跌至伊朗战争开始以来低位。市场权衡中东供应回流与美伊谈判不确定性，短期走势仍受消息面驱动。</p>
+            </div>
+            <div class="readout">日报表述：价格确认完成风险溢价回吐。</div>
+          </div>
+
+          <div class="item">
+            <div class="time">6月23日</div>
+            <div class="event">
+              <h3>美国给予伊朗石油60天制裁豁免</h3>
+              <p>制裁豁免允许伊朗继续销售石油，叠加海峡重开预期，使市场开始交易中东原油供应增加。不过伊朗未来是否收取通行费用仍有争议。</p>
+            </div>
+            <div class="readout">日报表述：供应端利空明确，但协议细节保留尾部风险。</div>
+          </div>
+
+          <div class="item">
+            <div class="time">6月23日</div>
+            <div class="event">
+              <h3>高运费吸引油轮重返霍尔木兹</h3>
+              <p>大型油轮进入波斯湾接货的日租金升至约28万美元，显著高于冲突前水平。高回报正在抵消部分战争险和运营风险。</p>
+            </div>
+            <div class="readout">日报表述：运费补偿推动物理供应链恢复。</div>
+          </div>
+
+          <div class="item">
+            <div class="time">6月23日</div>
+            <div class="event">
+              <h3>高盛提示远期需求下修风险</h3>
+              <p>高盛认为，战争造成的油价冲击可能加速电动车需求，至2027年底全球石油需求可能减少0.13-0.32百万桶/日，并对远期油价形成压力。</p>
+            </div>
+            <div class="readout">日报表述：中长期逻辑从供给冲击转向需求替代。</div>
+          </div>
+        </div>
+
+        <div class="dedupe">
+          <div class="note">
+            <h3>清洗规则</h3>
+            <ul>
+              <li>同一价格收盘稿只保留一个价格事实。</li>
+              <li>霍尔木兹复航、油轮回流、安全保证归为一条供应链恢复主线。</li>
+              <li>删除百科、旧闻、非过去32小时的背景资料。</li>
+            </ul>
+          </div>
+          <div class="note">
+            <h3>今日判断</h3>
+            <ul>
+              <li>短期偏利空：供应恢复预期压制价格。</li>
+              <li>中期偏震荡：库存修复与协议执行会限制单边下行。</li>
+              <li>风险点：通行费、核查争议、船东风险偏好和实际到港节奏。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sources">
+          来源：
+          <a href="https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-june-24-crude-oil-near-4-month-low-as-more-tankers-pass-through-hormuz-what-are-experts-saying/articleshow/131952818.cms?from=mdr">Economic Times</a> ·
+          <a href="https://www.wsj.com/finance/commodities-futures/oil-falls-on-signs-of-more-easing-of-supply-disruptions-in-mideast-8b2de17c">WSJ</a> ·
+          <a href="https://www.marketwatch.com/story/oil-tankers-are-being-lured-back-into-the-strait-of-hormuz-by-big-payouts-31bf81c8">MarketWatch</a> ·
+          <a href="https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-sell-off-oil-prices-us-waiving-oil-sanctions-iran/card/global-oil-prices-settle-at-lowest-level-since-the-start-of-iran-war-vGsJVkF13y8lvrGWZ7H0">MarketWatch Live</a> ·
+          <a href="https://www.wsj.com/finance/commodities-futures/oil-futures-rise-on-likely-technical-recovery-4d78de6f">WSJ Market Talk</a> ·
+          <a href="https://www.barrons.com/articles/oil-prices-today-iran-sanctions-hormuz-a49cd51b">Barron's</a> ·
+          <a href="https://www.businessinsider.com/goldman-sachs-oil-prices-iran-war-electric-vehicles-gas-prices-2026-6">Business Insider</a>
+        </div>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
